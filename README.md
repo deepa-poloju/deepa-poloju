@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, I'm Poloju Deepa  
+**Data Analyst — SQL • Power BI • Tableau • Excel • Data Visualization • DAX • Power Query**
 
-<!--
-**deepa-poloju/deepa-poloju** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+- 🔭 **Current project:** Insurance Analytics Dashboard (Power BI + SQL + Excel)  
+- 📊 I design data models, build dashboards, and transform raw data into actionable insights  
+- 🌱 **Learning:** Advanced DAX, Power Query automation, and storytelling with data  
+- 🌐 **Portfolio/LinkedIn:** [linkedin.com/in/deepapoloju-a0a5921b5](https://linkedin.com/in/deepapoloju-a0a5921b5)  
+- 📫 **Contact:** deepapoloju666@gmail.com  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💻 Tech Stack
+**SQL**, **Power BI**, **Tableau**, **Excel**, **Power Query**, **Data Cleaning**, **Data Visualization**, **DAX**, **Dashboard Creation**
+
+---
+
+## 📂 Projects (Pinned Below)
+1. **Insurance Analytics Dashboard** — KPIs, performance trends, and insights using Power BI & SQL  
+2. **Sales Performance Report** — Excel + DAX for revenue tracking and customer segmentation  
+3. **Customer Churn Analysis** — Tableau dashboard showcasing retention and churn insights  
+
+---
+
